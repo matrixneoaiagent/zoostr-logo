@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zoostr — Spark Gate preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #08080a; color: #ede9e0; font-family: system-ui, sans-serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-family: Syne, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: -.02em; margin: 0 0 4px; }
+  p { color: #7e7a70; font-size: 13px; margin: 0 0 28px; }
+  h2 { font: 500 11px/1 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #7e7a70; text-transform: uppercase; margin: 34px 0 12px; }
+  .row { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-end; }
+  .tile { background: #08080a; border: 1px solid #1c1c19; border-radius: 14px; padding: 10px; }
+  .light { background: #ede9e0; border-radius: 14px; padding: 14px; }
+  .light .tile { border-color: #d6d2c7; }
+  img { display: block; }
+  .s32 { width: 32px; } .s64 { width: 64px; } .s128 { width: 128px; } .s256 { width: 256px; }
+  .lock { width: 100%; max-width: 900px; border-radius: 12px; }
+  .cap { font: 11px 'IBM Plex Mono', monospace; color: #7e7a70; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Zoostr — Spark Gate</h1>
+  <p>Mark + wordmark · two hearthstones, one spark · ink / bone / acid</p>
+
+  <h2>Square lockup</h2>
+  <img class="tile" src="zoostr-logo.svg" width="420" alt="Zoostr square lockup">
+
+  <h2>Icon at size</h2>
+  <div class="row">
+    <div><img class="tile s32" src="zoostr-mark.svg" alt="32px"><div class="cap">32 px</div></div>
+    <div><img class="tile s64" src="zoostr-mark.svg" alt="64px"><div class="cap">64 px</div></div>
+    <div><img class="tile s128" src="zoostr-mark.svg" alt="128px"><div class="cap">128 px</div></div>
+    <div><img class="tile s256" src="zoostr-mark.svg" alt="256px"><div class="cap">256 px</div></div>
+  </div>
+
+  <h2>Horizontal lockup</h2>
+  <img class="lock" src="zoostr-lockup.svg" alt="Zoostr horizontal lockup">
+
+  <h2>On bone</h2>
+  <div class="light">
+    <div class="row">
+      <img class="tile s128" src="zoostr-mark.svg" alt="on light 128">
+      <img class="tile s64" src="zoostr-mark.svg" alt="on light 64">
+      <img class="tile s32" src="zoostr-mark.svg" alt="on light 32">
+    </div>
+  </div>
+</div>
+</body>
+</html>
